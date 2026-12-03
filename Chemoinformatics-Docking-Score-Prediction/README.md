@@ -52,9 +52,9 @@ Model performance was assessed using three regression evaluation metrics:
 
 | Model | RMSE | MAE | R² |
 |---|---:|---:|---:|
-| Linear Regression | 3.7662 | 2.9493 | -2.2966 |
+| Linear Regression | 3.7655 | 2.9486 | -2.2955 |
 | Random Forest | 1.8896 | 1.4889 | 0.1701 |
-| XGBoost | 1.9804 | 1.5554 | 0.0885 |
+| XGBoost | 1.9211 | 1.5004 | 0.1422 |
 
 The Random Forest model achieved the best performance among the three models, with the lowest RMSE and MAE and the highest R². However, its R² value indicates that the model explained only a modest proportion of the variation in docking scores.
 
