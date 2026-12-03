@@ -1,0 +1,8 @@
+Compound,Predicted_HIA_percent,Predicted_LogPS,Predicted_BBB_value,CYP2D6_Substrate,CYP3A4_Substrate,CYP2D6_Inhibitor,CYP3A4_Inhibitor,AMES_Toxicity,Lipinski_Rule_of_Five_compliant
+Reference ligand (benzohydroxamate inhibitor 12),100.0,-2.3,-0.877,No,Yes,No,No,No,Not reported
+1a,85.7,-2.837,-1.054,No,Yes,No,No,Yes,Yes
+1b,82.51,-3.029,-1.526,No,Yes,No,No,Yes,Yes
+1c,82.04,-3.121,-1.521,No,Yes,No,No,Yes,Yes
+1d,87.25,-2.668,-0.895,No,Yes,No,Yes,Yes,Yes
+1e,90.05,-2.476,-0.862,No,Yes,No,Yes,Yes,Yes
+1f,86.86,-2.663,-1.333,No,Yes,No,Yes,Yes,No
